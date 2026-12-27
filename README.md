@@ -57,11 +57,14 @@ Enter your password, then run:
 CREATE DATABASE IF NOT EXISTS `maziwa-hub-database`;
 USE `maziwa-hub-database`;
 
-SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/farmers.sql;
-SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/centres.sql;
-SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/deliveries.sql;
+SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/database/Part-B/farmers.sql;
+SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/database/Part-B/centres.sql;
+SOURCE C:/Users/PC/Desktop/BIT3120-projects/Task-2/database/Part-B/deliveries.sql;
 ```
 
+```
+PS: I used C:/Users/PC/Desktop/BIT3120-projects/ as that is where I created the repo , use the appropriate path please! Else might get an error 2.
+```
 Type `QUIT;` to exit MySQL.
 
 ## 5. Generate a JWT token
