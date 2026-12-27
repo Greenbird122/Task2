@@ -10,8 +10,8 @@
 ## 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/Greenbird122/Maziwa-Hub-Task-1.git
-cd Maziwa-Hub-Task-1
+git clone https://github.com/Greenbird122/Task2.git
+cd Task2
 npm install
 ```
 
